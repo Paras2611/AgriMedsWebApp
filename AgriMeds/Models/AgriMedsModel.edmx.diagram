@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<edmx:Edmx Version="3.0" xmlns:edmx="http://schemas.microsoft.com/ado/2009/11/edmx">
+ <!-- EF Designer content (DO NOT EDIT MANUALLY BELOW HERE) -->
+  <edmx:Designer xmlns="http://schemas.microsoft.com/ado/2009/11/edmx">
+    <!-- Diagram content (shape and connector positions) -->
+    <edmx:Diagrams>
+      <Diagram DiagramId="1ed6a04c9a324b1e8c218c91f7a6f361" Name="Diagram1">
+        <EntityTypeShape EntityType="AgriMedsDatabaseModel.Cart" Width="1.5" PointX="5.25" PointY="13.875" IsExpanded="true" />
+        <EntityTypeShape EntityType="AgriMedsDatabaseModel.CartItem" Width="1.5" PointX="7.5" PointY="9.75" IsExpanded="true" />
+        <EntityTypeShape EntityType="AgriMedsDatabaseModel.Category" Width="1.5" PointX="0.75" PointY="7.5" IsExpanded="true" />
+        <EntityTypeShape EntityType="AgriMedsDatabaseModel.InventoryLog" Width="1.5" PointX="7.5" PointY="12.75" IsExpanded="true" />
+        <EntityTypeShape EntityType="AgriMedsDatabaseModel.OrderItem" Width="1.5" PointX="7.5" PointY="6.75" IsExpanded="true" />
+        <EntityTypeShape EntityType="AgriMedsDatabaseModel.Order" Width="1.5" PointX="5.25" PointY="3.375" IsExpanded="true" />
+        <EntityTypeShape EntityType="AgriMedsDatabaseModel.Payment" Width="1.5" PointX="7.5" PointY="2.75" IsExpanded="true" />
+        <EntityTypeShape EntityType="AgriMedsDatabaseModel.Product" Width="1.5" PointX="5.25" PointY="8.875" IsExpanded="true" />
+        <EntityTypeShape EntityType="AgriMedsDatabaseModel.ProductSupplier" Width="1.5" PointX="10.5" PointY="9.75" IsExpanded="true" />
+        <EntityTypeShape EntityType="AgriMedsDatabaseModel.SubCategory" Width="1.5" PointX="3" PointY="12.25" IsExpanded="true" />
+        <EntityTypeShape EntityType="AgriMedsDatabaseModel.Supplier" Width="1.5" PointX="8.25" PointY="15.75" IsExpanded="true" />
+        <EntityTypeShape EntityType="AgriMedsDatabaseModel.UserAddress" Width="1.5" PointX="3" PointY="3.375" IsExpanded="true" />
+        <EntityTypeShape EntityType="AgriMedsDatabaseModel.User" Width="1.5" PointX="0.75" PointY="3.25" IsExpanded="true" />
+        <AssociationConnector Association="AgriMedsDatabaseModel.FK__Cart__UserId__3D5E1FD2" ManuallyRouted="false" />
+        <AssociationConnector Association="AgriMedsDatabaseModel.FK__CartItems__CartI__403A8C7D" ManuallyRouted="false" />
+        <AssociationConnector Association="AgriMedsDatabaseModel.FK__CartItems__Produ__412EB0B6" ManuallyRouted="false" />
+        <AssociationConnector Association="AgriMedsDatabaseModel.FK__Products__Catego__32E0915F" ManuallyRouted="false" />
+        <AssociationConnector Association="AgriMedsDatabaseModel.FK__SubCatego__Categ__2E1BDC42" ManuallyRouted="false" />
+        <AssociationConnector Association="AgriMedsDatabaseModel.FK__Inventory__Produ__5070F446" ManuallyRouted="false" />
+        <AssociationConnector Association="AgriMedsDatabaseModel.FK__OrderItem__Order__48CFD27E" ManuallyRouted="false" />
+        <AssociationConnector Association="AgriMedsDatabaseModel.FK__OrderItem__Produ__49C3F6B7" ManuallyRouted="false" />
+        <AssociationConnector Association="AgriMedsDatabaseModel.FK__Orders__AddressI__45F365D3" ManuallyRouted="false" />
+        <AssociationConnector Association="AgriMedsDatabaseModel.FK__Orders__UserId__44FF419A" ManuallyRouted="false" />
+        <AssociationConnector Association="AgriMedsDatabaseModel.FK__Payments__OrderI__4CA06362" ManuallyRouted="false" />
+        <AssociationConnector Association="AgriMedsDatabaseModel.FK__Products__SubCat__33D4B598" ManuallyRouted="false" />
+        <AssociationConnector Association="AgriMedsDatabaseModel.FK__ProductSu__Produ__38996AB5" ManuallyRouted="false" />
+        <AssociationConnector Association="AgriMedsDatabaseModel.FK__ProductSu__Suppl__398D8EEE" ManuallyRouted="false" />
+        <AssociationConnector Association="AgriMedsDatabaseModel.FK__UserAddre__UserI__29572725" ManuallyRouted="false" />
+      </Diagram>
+    </edmx:Diagrams>
+  </edmx:Designer>
+</edmx:Edmx>

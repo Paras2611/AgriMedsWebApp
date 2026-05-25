@@ -1,0 +1,29 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<xs:schema id="CustomerReportDS" targetNamespace="http://tempuri.org/CustomerReportDS.xsd" xmlns:mstns="http://tempuri.org/CustomerReportDS.xsd" xmlns="http://tempuri.org/CustomerReportDS.xsd" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata" xmlns:msprop="urn:schemas-microsoft-com:xml-msprop" attributeFormDefault="qualified" elementFormDefault="qualified">
+  <xs:annotation>
+    <xs:appinfo source="urn:schemas-microsoft-com:xml-msdatasource">
+      <DataSource DefaultConnectionIndex="0" FunctionsComponentName="QueriesTableAdapter" Modifier="AutoLayout, AnsiClass, Class, Public" SchemaSerializationMode="IncludeSchema" xmlns="urn:schemas-microsoft-com:xml-msdatasource">
+        <Connections />
+        <Tables />
+        <Sources />
+      </DataSource>
+    </xs:appinfo>
+  </xs:annotation>
+  <xs:element name="CustomerReportDS" msdata:IsDataSet="true" msdata:UseCurrentLocale="true" msprop:EnableTableAdapterManager="true" msprop:Generator_DataSetName="CustomerReportDS" msprop:Generator_UserDSName="CustomerReportDS">
+    <xs:complexType>
+      <xs:choice minOccurs="0" maxOccurs="unbounded">
+        <xs:element name="CustomerTable" msprop:Generator_TableClassName="CustomerTableDataTable" msprop:Generator_TableVarName="tableCustomerTable" msprop:Generator_TablePropName="CustomerTable" msprop:Generator_RowDeletingName="CustomerTableRowDeleting" msprop:Generator_RowChangingName="CustomerTableRowChanging" msprop:Generator_RowEvHandlerName="CustomerTableRowChangeEventHandler" msprop:Generator_RowDeletedName="CustomerTableRowDeleted" msprop:Generator_UserTableName="CustomerTable" msprop:Generator_RowChangedName="CustomerTableRowChanged" msprop:Generator_RowEvArgName="CustomerTableRowChangeEvent" msprop:Generator_RowClassName="CustomerTableRow">
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element name="CustomerName" msprop:Generator_ColumnVarNameInTable="columnCustomerName" msprop:Generator_ColumnPropNameInRow="CustomerName" msprop:Generator_ColumnPropNameInTable="CustomerNameColumn" msprop:Generator_UserColumnName="CustomerName" type="xs:string" minOccurs="0" />
+              <xs:element name="Email" msprop:Generator_ColumnVarNameInTable="columnEmail" msprop:Generator_ColumnPropNameInRow="Email" msprop:Generator_ColumnPropNameInTable="EmailColumn" msprop:Generator_UserColumnName="Email" type="xs:string" minOccurs="0" />
+              <xs:element name="TotalOrders" msprop:Generator_ColumnVarNameInTable="columnTotalOrders" msprop:Generator_ColumnPropNameInRow="TotalOrders" msprop:Generator_ColumnPropNameInTable="TotalOrdersColumn" msprop:Generator_UserColumnName="TotalOrders" type="xs:int" minOccurs="0" />
+              <xs:element name="TotalSpent" msprop:Generator_ColumnVarNameInTable="columnTotalSpent" msprop:Generator_ColumnPropNameInRow="TotalSpent" msprop:Generator_ColumnPropNameInTable="TotalSpentColumn" msprop:Generator_UserColumnName="TotalSpent" type="xs:decimal" minOccurs="0" />
+              <xs:element name="LastOrderDate" msprop:Generator_ColumnVarNameInTable="columnLastOrderDate" msprop:Generator_ColumnPropNameInRow="LastOrderDate" msprop:Generator_ColumnPropNameInTable="LastOrderDateColumn" msprop:Generator_UserColumnName="LastOrderDate" type="xs:dateTime" minOccurs="0" />
+            </xs:sequence>
+          </xs:complexType>
+        </xs:element>
+      </xs:choice>
+    </xs:complexType>
+  </xs:element>
+</xs:schema>

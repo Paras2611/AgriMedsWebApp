@@ -1,0 +1,42 @@
+## Ignore Visual Studio temporary files, build results, and user-specific files
+
+# User-specific files
+*.rsuser
+*.suo
+*.user
+*.userprd
+*.userprefs
+*.dbmdl
+*.jfm
+
+# Build results
+[Bb]in/
+[Oo]bj/
+[Xx]64/
+[Xx]86/
+[Aa]rm/
+[Aa]rm64/
+bld/
+[Bb]in/
+[Oo]bj/
+_Refs/
+
+# Visual Studio 2015/2017/2019/2022 cache directory
+.vs/
+
+# NuGet Packages
+packages/
+# When using Package Restore, we don't need to track the packages folder
+!packages/repositories.config
+
+# SQL Server database files
+*.ldf
+*.mdf
+
+# Entity Framework crash logs
+*.stackdump
+
+# Windows temp files
+Thumbs.db
+ehthumbs.db
+Desktop.ini
